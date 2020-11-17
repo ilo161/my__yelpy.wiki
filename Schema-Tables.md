@@ -43,7 +43,7 @@
     </tr>
     <tr>
       <td>zip_code</td>
-      <td>integer</td>
+      <td>string</td>
       <td> not null </td>
     </tr>
 </table>
