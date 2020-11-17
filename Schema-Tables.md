@@ -97,6 +97,11 @@
       <td>uniqueness: true, default:""</td>
     </tr>
     <tr>
+      <td>first_class</td>
+      <td>boolean</td>
+      <td>default:false</td>
+    </tr>
+    <tr>
       <td>category</td>
       <td>integer</td>
       <td>not null: true </td>
