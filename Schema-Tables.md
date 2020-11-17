@@ -154,7 +154,7 @@
       <td>not null</td>
     </tr>
     <tr>
-      <td>author_id</td> 
+      <td>user_id</td> 
       <td>integer</td>
       <td>not null</td>
     </tr>
