@@ -34,10 +34,8 @@
         "address": "1235 Bean St",
         "city": "Seattle",
         "zipCode": "23425",
-        "currentRating": 5,
-        "totalReviews": 25,
+        "firstClass: false
         "website": "www.coffeetopia.com",
-        "costlyRating": 2,
         "category": 3,
         "openTime": 5,
         "closeTime": 19,
@@ -52,10 +50,8 @@
         "address": "5321 wooly Ave",
         "city": "Seattle",
         "zipCode": "23425",
-        "currentRating": 4,
-        "totalReviews": 43,
+        "firstClass": false
         "website": "www.sweatersrus.com",
-        "costlyRating": 3,
         "category": 9,
         "openTime": 9,
         "closeTime": 21,
@@ -70,10 +66,8 @@
         "address": "5321 waterUP Ave",
         "city": "Seattle",
         "zipCode": "23425",
-        "currentRating": 5,
-        "totalReviews": 564,
+        "firstClass": false,
         "website": "www.hydroplanet.com",
-        "costlyRating": 4,
         "category": 2,
         "openTime": 9,
         "closeTime": 15,
@@ -87,7 +81,7 @@
       "1": {
         "id": 1,
         "businessId": 125,
-        "authorId": 22,
+        "userId": 22,
         "title": "Amazing WATER!!!",
         "body": "OMG this water is so clean and pure",
         "rating": 5
@@ -95,7 +89,7 @@
       "2": {
         "id": 2,
         "businessId": 101,
-        "authorId": 11,
+        "userId": 11,
         "title": "Medium Roast",
         "body": "The quality of these beans make for an excellent latte",
         "rating": 5
@@ -103,7 +97,7 @@
       "4": {
         "id": 4,
         "businessId": 102,
-        "authorId": 22,
+        "userId": 22,
         "title": "Sweaters are really warm!",
         "body": "These sweaters are high quality",
         "rating": 5
